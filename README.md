@@ -35,3 +35,9 @@ Gamepad: A acelera, B freia, X/Y nitro, LB/RB marchas, Start pausa.
 ## Pistas
 
 Costa Azul · Deserto Rubro · Vale Nevado · Cidade Noturna
+
+
+
+<p align="center">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEik8ck7bXXtSlJjvAM3lP2GW8BWvzpz2aW7XMcFJ-h40WP8vPJcwSMSJ3swA6c28uNEBGmCZc1FnV9u7C2guOEWKSe7pLPdNsYOnaqL0SCNSC1AkOnagXm3ayqshRlPfQxInsLZA169qfYCSiB4k1lUMgORnu5E4_6qxO_daLXsMFuRUO_J58oyA1U_S2Ff/s1125/screenshot-2026-12-11_18-39-49.png" alt="Captura de tela do maiOs" width="800">
+</p>
